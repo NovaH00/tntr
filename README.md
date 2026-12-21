@@ -1,6 +1,9 @@
 # tntr
 
-A small header-only C++20 progress-bar view for sized ranges.
+A small header-only C++20 progress-bar view for sized ranges
+inspired by [tqdm](https://github.com/tqdm/tqdm).
+
+tntr is derived from the word "tiến trình" which mean "progress" in Vietnamese.
 
 Wrap any sized range/view in `tntr::progress` and iterate it normally. A
 progress bar is rendered to `std::cout` while iterating and left at 100% when
